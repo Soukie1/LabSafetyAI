@@ -1,0 +1,18 @@
+意图识别模型 5 折分层交叉验证结果
+========================================================================
+样本数: 160，类别数: 8
+字符 1–4gram TF-IDF + Logistic Regression: Acc=0.7000 Macro-F1=0.7052 Weighted-F1=0.7052 time=0.06s
+字符 1–4gram TF-IDF + LinearSVC: Acc=0.7250 Macro-F1=0.7292 Weighted-F1=0.7292 time=0.05s
+字符 1–4gram TF-IDF + 校准 LinearSVC（最终模型）: Acc=0.7125 Macro-F1=0.7145 Weighted-F1=0.7145 time=0.34s
+字符 1–4gram TF-IDF + ComplementNB: Acc=0.6625 Macro-F1=0.6613 Weighted-F1=0.6613 time=0.04s
+领域分词 TF-IDF + Logistic Regression: Acc=0.5750 Macro-F1=0.5755 Weighted-F1=0.5755 time=0.51s
+
+最终模型 char_svc_cal 各类别指标（out-of-fold predictions）
+hazard       危害特性           P=0.7895 R=0.7500 F1=0.7692 n=20
+ppe          个体防护           P=0.6087 R=0.7000 F1=0.6512 n=20
+storage      储存与相容性         P=0.6842 R=0.6500 F1=0.6667 n=20
+emergency    应急处置           P=0.6250 R=0.5000 F1=0.5556 n=20
+waste        废物处置           P=0.9375 R=0.7500 F1=0.8333 n=20
+equipment    设备与操作          P=0.6071 R=0.8500 F1=0.7083 n=20
+regulation   通用规则           P=0.6364 R=0.7000 F1=0.6667 n=20
+out_of_scope 超出范围           P=0.9412 R=0.8000 F1=0.8649 n=20

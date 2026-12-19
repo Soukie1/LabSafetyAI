@@ -1,0 +1,16 @@
+# Local environments and installed dependencies
+.deps/
+.venv/
+frontend/node_modules/
+__pycache__/
+*.pyc
+
+# Build output and local databases
+frontend/dist/
+backend/artifacts/labsafety.db*
+experiments/results/_eval*.sqlite
+.env
+
+# Screenshots produced only for smoke testing
+docs/figures/smoke_*.png
+docs/figures/fig_ui_mobile_check.png

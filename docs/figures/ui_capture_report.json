@@ -1,0 +1,39 @@
+{
+  "screenshots": [
+    {
+      "file": "fig_ui_home.png",
+      "bytes": 581145
+    },
+    {
+      "file": "fig_ui_qa.png",
+      "bytes": 486398
+    },
+    {
+      "file": "fig_ui_graph.png",
+      "bytes": 655604
+    },
+    {
+      "file": "fig_ui_graph_closure.png",
+      "bytes": 675960
+    },
+    {
+      "file": "fig_ui_documents.png",
+      "bytes": 549068
+    },
+    {
+      "file": "fig_ui_document_detail.png",
+      "bytes": 374192
+    },
+    {
+      "file": "fig_ui_dashboard.png",
+      "bytes": 467494
+    },
+    {
+      "file": "fig_ui_mobile_check.png",
+      "bytes": 195163
+    }
+  ],
+  "console_errors": [],
+  "qa_answer_preview": "结论：不可同柜、同托盘或紧邻混存。[1]\n推理链：浓硫酸 属于 酸性腐蚀品；氢氧化钠 属于 强碱；知识图谱显式规则“酸性腐蚀品 与 强碱 禁混存”经类别继承与对称性规则，推出“浓硫酸 与 氢氧化钠 禁混存”。\n\n知识库检索依据：\n• “浓硫酸、浓盐酸、浓硝酸等强酸应与氢氧化钠、氢氧化钾等强碱分柜或分托盘存放，并设置耐酸二次容器防止泄漏扩散。” [1]",
+  "dashboard_text_preview": "LabSafetyAI\n实验室安全智能体\n发起新问答\nNEW\n工作空间\n安全问答\nASK · 有据可查\n知识图谱\nGRAPH · 关系推理\n安全知识库\nCORPUS · 语料与索引\n数据看板\nINSIGHT · 运行洞察\n最近问答\n浓硫酸和氢氧化钠能放在一起吗？\n学校实验室周末开放到几点？\n含卤有机废液应该怎样分类收集？\nAI 引擎已就绪\nKG · Hybrid RAG · Traceable\nLIVE\n课程设计作品 · v1.0.0\n本地知识 · 可解释 · 可复现\n安全教育工作台\n/\n数据看板\n本地知识库 · 引用可溯源\n2026年12月19日周六\nAPI 文档\n↗\nOBSERVABILITY · 运行洞察\n看见知识服务的运行脉搏\n\n实时统计问答记录、意图分布、反馈与知识资产。所有指标均来自本地 SQLite；界面演示数据由可复现的种子脚本生成，仅用于展示系统能力，不作为模型性能证据。\n\n演示运行数据\n刷新数据\n累计问答\n39\n次\n今日新增 8 次 · 已回答 35 次\n每一次提问都在沉淀安全知识服务\n平均响应时间\n17\nms\n端到端耗时 · 本地离线可复现\n图谱推理 + 双通道检索 + 受约束生成\n回答覆盖率\n89.7\n%\n拒答 2 次 · 证据不足 2 次\n宁可诚实拒答，也不"
+}

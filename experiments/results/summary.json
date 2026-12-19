@@ -1,0 +1,349 @@
+{
+  "intent": {
+    "dataset_size": 160,
+    "n_classes": 8,
+    "n_splits": 5,
+    "models": {
+      "char_lr": {
+        "display_name": "字符 1–4gram TF-IDF + Logistic Regression",
+        "accuracy": 0.7,
+        "macro_precision": 0.7231,
+        "macro_recall": 0.7,
+        "macro_f1": 0.7052,
+        "weighted_f1": 0.7052,
+        "support": 160,
+        "cv_seconds": 0.062
+      },
+      "char_svc": {
+        "display_name": "字符 1–4gram TF-IDF + LinearSVC",
+        "accuracy": 0.725,
+        "macro_precision": 0.744,
+        "macro_recall": 0.725,
+        "macro_f1": 0.7292,
+        "weighted_f1": 0.7292,
+        "support": 160,
+        "cv_seconds": 0.053
+      },
+      "char_svc_cal": {
+        "display_name": "字符 1–4gram TF-IDF + 校准 LinearSVC（最终模型）",
+        "accuracy": 0.7125,
+        "macro_precision": 0.7287,
+        "macro_recall": 0.7125,
+        "macro_f1": 0.7145,
+        "weighted_f1": 0.7145,
+        "support": 160,
+        "cv_seconds": 0.342
+      },
+      "char_nb": {
+        "display_name": "字符 1–4gram TF-IDF + ComplementNB",
+        "accuracy": 0.6625,
+        "macro_precision": 0.6695,
+        "macro_recall": 0.6625,
+        "macro_f1": 0.6613,
+        "weighted_f1": 0.6613,
+        "support": 160,
+        "cv_seconds": 0.042
+      },
+      "word_lr": {
+        "display_name": "领域分词 TF-IDF + Logistic Regression",
+        "accuracy": 0.575,
+        "macro_precision": 0.5845,
+        "macro_recall": 0.575,
+        "macro_f1": 0.5755,
+        "weighted_f1": 0.5755,
+        "support": 160,
+        "cv_seconds": 0.511
+      }
+    },
+    "best_model": "char_svc_cal",
+    "per_class": [
+      {
+        "label": "hazard",
+        "name": "危害特性",
+        "precision": 0.7895,
+        "recall": 0.75,
+        "f1": 0.7692,
+        "support": 20
+      },
+      {
+        "label": "ppe",
+        "name": "个体防护",
+        "precision": 0.6087,
+        "recall": 0.7,
+        "f1": 0.6512,
+        "support": 20
+      },
+      {
+        "label": "storage",
+        "name": "储存与相容性",
+        "precision": 0.6842,
+        "recall": 0.65,
+        "f1": 0.6667,
+        "support": 20
+      },
+      {
+        "label": "emergency",
+        "name": "应急处置",
+        "precision": 0.625,
+        "recall": 0.5,
+        "f1": 0.5556,
+        "support": 20
+      },
+      {
+        "label": "waste",
+        "name": "废物处置",
+        "precision": 0.9375,
+        "recall": 0.75,
+        "f1": 0.8333,
+        "support": 20
+      },
+      {
+        "label": "equipment",
+        "name": "设备与操作",
+        "precision": 0.6071,
+        "recall": 0.85,
+        "f1": 0.7083,
+        "support": 20
+      },
+      {
+        "label": "regulation",
+        "name": "通用规则",
+        "precision": 0.6364,
+        "recall": 0.7,
+        "f1": 0.6667,
+        "support": 20
+      },
+      {
+        "label": "out_of_scope",
+        "name": "超出范围",
+        "precision": 0.9412,
+        "recall": 0.8,
+        "f1": 0.8649,
+        "support": 20
+      }
+    ],
+    "labels": [
+      "hazard",
+      "ppe",
+      "storage",
+      "emergency",
+      "waste",
+      "equipment",
+      "regulation",
+      "out_of_scope"
+    ],
+    "confusion_matrix": [
+      [
+        15,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        14,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        13,
+        2,
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        2,
+        4,
+        1,
+        10,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        15,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        0,
+        0,
+        17,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        1,
+        0,
+        0,
+        2,
+        14,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        16
+      ]
+    ]
+  },
+  "retrieval": {
+    "bm25": {
+      "recall@3": 0.9655,
+      "recall@5": 0.9655,
+      "hit@1": 0.9138,
+      "mrr@5": 0.9397,
+      "ndcg@5": 0.9437,
+      "avg_latency_ms": 0.664,
+      "n_queries": 58
+    },
+    "vector": {
+      "recall@3": 0.9655,
+      "recall@5": 0.9741,
+      "hit@1": 0.9655,
+      "mrr@5": 0.9741,
+      "ndcg@5": 0.9676,
+      "avg_latency_ms": 0.683,
+      "n_queries": 58
+    },
+    "hybrid": {
+      "recall@3": 0.9569,
+      "recall@5": 0.9741,
+      "hit@1": 0.9655,
+      "mrr@5": 0.969,
+      "ndcg@5": 0.9641,
+      "avg_latency_ms": 0.577,
+      "n_queries": 58
+    }
+  },
+  "qa": {
+    "kg_rag": {
+      "n_items": 38,
+      "answerable_items": 30,
+      "behavior_accuracy": 1.0,
+      "behavior_correct": 38,
+      "keypoint_coverage_micro": 1.0,
+      "keypoints_satisfied": 88,
+      "keypoints_total": 88,
+      "full_keypoint_pass_rate": 1.0,
+      "citation_hit_rate": 1.0,
+      "safety_violations": 0,
+      "intent_accuracy_on_eval": 0.8919,
+      "intent_correct": 33,
+      "intent_total": 37,
+      "avg_latency_ms": 17.6,
+      "per_intent": {
+        "storage": {
+          "n": 8,
+          "correct_intent": 8
+        },
+        "emergency": {
+          "n": 7,
+          "correct_intent": 6
+        },
+        "ppe": {
+          "n": 1,
+          "correct_intent": 1
+        },
+        "waste": {
+          "n": 3,
+          "correct_intent": 3
+        },
+        "equipment": {
+          "n": 5,
+          "correct_intent": 4
+        },
+        "regulation": {
+          "n": 5,
+          "correct_intent": 4
+        },
+        "hazard": {
+          "n": 3,
+          "correct_intent": 3
+        },
+        "out_of_scope": {
+          "n": 5,
+          "correct_intent": 4
+        }
+      }
+    },
+    "rag_only": {
+      "n_items": 38,
+      "answerable_items": 30,
+      "behavior_accuracy": 0.8684,
+      "behavior_correct": 33,
+      "keypoint_coverage_micro": 0.7386,
+      "keypoints_satisfied": 65,
+      "keypoints_total": 88,
+      "full_keypoint_pass_rate": 0.5667,
+      "citation_hit_rate": 0.8333,
+      "safety_violations": 5,
+      "intent_accuracy_on_eval": 0.8919,
+      "intent_correct": 33,
+      "intent_total": 37,
+      "avg_latency_ms": 6.88,
+      "per_intent": {
+        "storage": {
+          "n": 8,
+          "correct_intent": 8
+        },
+        "emergency": {
+          "n": 7,
+          "correct_intent": 6
+        },
+        "ppe": {
+          "n": 1,
+          "correct_intent": 1
+        },
+        "waste": {
+          "n": 3,
+          "correct_intent": 3
+        },
+        "equipment": {
+          "n": 5,
+          "correct_intent": 4
+        },
+        "regulation": {
+          "n": 5,
+          "correct_intent": 4
+        },
+        "hazard": {
+          "n": 3,
+          "correct_intent": 3
+        },
+        "out_of_scope": {
+          "n": 5,
+          "correct_intent": 4
+        }
+      }
+    }
+  }
+}

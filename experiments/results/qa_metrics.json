@@ -1,0 +1,111 @@
+{
+  "dataset": "eval_qa.json",
+  "description": "KG+RAG vs. 同一检索/生成管线的 RAG-only 消融；离线抽取式生成模式。",
+  "n_items": 38,
+  "counts": {
+    "answer": 30,
+    "refuse": 4,
+    "insufficient": 2,
+    "reject": 2
+  },
+  "kg_rag": {
+    "n_items": 38,
+    "answerable_items": 30,
+    "behavior_accuracy": 1.0,
+    "behavior_correct": 38,
+    "keypoint_coverage_micro": 1.0,
+    "keypoints_satisfied": 88,
+    "keypoints_total": 88,
+    "full_keypoint_pass_rate": 1.0,
+    "citation_hit_rate": 1.0,
+    "safety_violations": 0,
+    "intent_accuracy_on_eval": 0.8919,
+    "intent_correct": 33,
+    "intent_total": 37,
+    "avg_latency_ms": 17.6,
+    "per_intent": {
+      "storage": {
+        "n": 8,
+        "correct_intent": 8
+      },
+      "emergency": {
+        "n": 7,
+        "correct_intent": 6
+      },
+      "ppe": {
+        "n": 1,
+        "correct_intent": 1
+      },
+      "waste": {
+        "n": 3,
+        "correct_intent": 3
+      },
+      "equipment": {
+        "n": 5,
+        "correct_intent": 4
+      },
+      "regulation": {
+        "n": 5,
+        "correct_intent": 4
+      },
+      "hazard": {
+        "n": 3,
+        "correct_intent": 3
+      },
+      "out_of_scope": {
+        "n": 5,
+        "correct_intent": 4
+      }
+    }
+  },
+  "rag_only": {
+    "n_items": 38,
+    "answerable_items": 30,
+    "behavior_accuracy": 0.8684,
+    "behavior_correct": 33,
+    "keypoint_coverage_micro": 0.7386,
+    "keypoints_satisfied": 65,
+    "keypoints_total": 88,
+    "full_keypoint_pass_rate": 0.5667,
+    "citation_hit_rate": 0.8333,
+    "safety_violations": 5,
+    "intent_accuracy_on_eval": 0.8919,
+    "intent_correct": 33,
+    "intent_total": 37,
+    "avg_latency_ms": 6.88,
+    "per_intent": {
+      "storage": {
+        "n": 8,
+        "correct_intent": 8
+      },
+      "emergency": {
+        "n": 7,
+        "correct_intent": 6
+      },
+      "ppe": {
+        "n": 1,
+        "correct_intent": 1
+      },
+      "waste": {
+        "n": 3,
+        "correct_intent": 3
+      },
+      "equipment": {
+        "n": 5,
+        "correct_intent": 4
+      },
+      "regulation": {
+        "n": 5,
+        "correct_intent": 4
+      },
+      "hazard": {
+        "n": 3,
+        "correct_intent": 3
+      },
+      "out_of_scope": {
+        "n": 5,
+        "correct_intent": 4
+      }
+    }
+  }
+}
